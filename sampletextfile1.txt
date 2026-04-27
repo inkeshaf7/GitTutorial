@@ -1,1 +1,2 @@
 This is sample text file 1 Now Updating this file
+Some new code changes
